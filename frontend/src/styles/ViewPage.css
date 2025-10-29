@@ -1,0 +1,59 @@
+.view-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.faculty-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2f6ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.faculty-info h2 {
+  margin: 0;
+  color: #0056b3;
+}
+
+.faculty-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.application-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.app-details p {
+  margin: 5px 0;
+}
+
+.status-box {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.status-box.hod {
+  background: #e7f1ff;
+}
+
+.status-box.ir {
+  background: #eaffea;
+}
+
+.status-box.payment {
+  background: #fff3cd;
+}
